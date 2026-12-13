@@ -1,0 +1,44 @@
+body {
+    --portfolio-navy: #172554;
+    --bs-body-color: #475569;
+    color: var(--bs-body-color);
+    background-color: #f6f8fc;
+}
+
+main :is(h1, h2, h3) {
+    color: var(--portfolio-navy);
+}
+
+main .card {
+    --bs-card-border-color: #e2e8f0;
+}
+
+.portfolio-title {
+    font-family: "Space Grotesk", "Rubik", system-ui, sans-serif;
+    font-weight: 700;
+}
+
+.portfolio-link {
+    color: #0212ca;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.2em;
+}
+
+.portfolio-link:visited {
+    color: #37469b;
+}
+
+.portfolio-link:hover {
+    color: #141f8f;
+    text-decoration-thickness: 2px;
+}
+
+.portfolio-link:focus-visible {
+    outline: 2px solid #0212ca;
+    outline-offset: 3px;
+}
+
+.portfolio-link:active {
+    color: var(--portfolio-navy);
+}
